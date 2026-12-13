@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio cá nhân của Nguyễn Tuấn Anh Kiệt - Sinh viên Công nghệ thông tin, giới thiệu năng lực chuyên môn, dự án thực tế và thông tin liên hệ.">
+    <title>Nguyễn Tuấn Anh Kiệt | Portfolio Cá Nhân</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="dau-trang" id="dau-trang">
+        <div class="khung-chua thanh-dieu-huong-wrap">
+            <a href="#trang-chu" class="logo-chu" aria-label="Trang chủ Nguyễn Tuấn Anh Kiệt">
+                <span class="logo-ky-hieu">&lt;/&gt;</span>
+                <span>AnhKiet.dev</span>
+            </a>
+
+            <nav class="thanh-dieu-huong" aria-label="Điều hướng chính">
+                <ul class="danh-sach-menu" id="danh-sach-menu">
+                    <li><a href="#trang-chu" class="lien-ket-menu dang-chon">Trang chủ</a></li>
+                    <li><a href="#gioi-thieu" class="lien-ket-menu">Giới thiệu</a></li>
+                    <li><a href="#ky-nang" class="lien-ket-menu">Kỹ năng</a></li>
+                    <li><a href="#du-an" class="lien-ket-menu">Dự án</a></li>
+                    <li><a href="#lien-he" class="lien-ket-menu">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="cum-nut-dau-trang">
+                <a href="./cv-nguyen-tuan-anh-kiet.pdf" download class="nut nut-phu nut-nho">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Tải CV</span>
+                </a>
+
+                <button type="button" class="nut-bieu-tuong" id="nut-doi-giao-dien" aria-label="Chuyển giao diện sáng hoặc tối" aria-pressed="false">
+                    <svg class="bieu-tuong-toi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="bieu-tuong-sang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+
+                <button type="button" class="nut-bieu-tuong nut-menu-di-dong" id="nut-mo-menu" aria-label="Mở hoặc đóng menu điều hướng" aria-expanded="false" aria-controls="danh-sach-menu">
+                    <svg class="icon-mo" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="icon-dong" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="khu-vuc-dau-trang" id="trang-chu">
+            <div class="khung-chua luoi-dau-trang">
+                <div class="noi-dung-dau-trang">
+                    <span class="nhan-chao">Portfolio Cá Nhân</span>
+                    <h1 class="ho-ten-chinh">Nguyễn Tuấn Anh Kiệt</h1>
+                    <p class="vai-tro-chinh">Sinh viên Công nghệ thông tin — Định hướng Frontend &amp; Fullstack Developer</p>
+                    <p class="gioi-thieu-ngan">
+                        Xin chào! Em là sinh viên ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng. Mình yêu thích xây dựng giao diện web chuẩn ngữ nghĩa, tối ưu trải nghiệm người dùng và thiết kế cơ sở dữ liệu chặt chẽ, luôn sẵn sàng học hỏi công nghệ mới.
+                    </p>
+                    <div class="nhom-nut-hanh-dong">
+                        <a href="#du-an" class="nut nut-chinh">Xem dự án</a>
+                        <a href="#lien-he" class="nut nut-vien">Liên hệ</a>
+                    </div>
+                </div>
+
+                <div class="khung-anh-dai-dien">
+                    <img src="./anhkiet.jpg"
+                         alt="Ảnh đại diện của Nguyễn Tuấn Anh Kiệt"
+                         width="340"
+                         height="340"
+                         class="anh-dai-dien">
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc" id="gioi-thieu">
+            <div class="khung-chua">
+                <div class="tieu-de-khu-vuc">
+                    <span class="nhan-khu-vuc">01. Tổng quan</span>
+                    <h2>Giới thiệu bản thân</h2>
+                </div>
+
+                <div class="luoi-gioi-thieu">
+                    <div class="doan-gioi-thieu-chi-tiet">
+                        <p>
+                            Hiện tại, mình đang theo học chương trình Kỹ sư Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng. Trong quá trình học tập trên giảng đường, mình đã xây dựng nền tảng vững chắc về tư duy lập trình cấu trúc với C/C++, cấu trúc dữ liệu và giải thuật, thiết kế cơ sở dữ liệu quan hệ trên SQL Server cũng như phát triển giao diện web bằng HTML5, CSS3 và JavaScript thuần.
+                        </p>
+                        <p>
+                            Niềm đam mê lớn nhất của mình là biến những ý tưởng trên bản vẽ thành các ứng dụng web trực quan, mượt mà, có cấu trúc mã nguồn sạch sẽ và dễ bảo trì. Bên cạnh kỹ thuật lập trình, mình cũng chú trọng rèn luyện tư duy giải quyết vấn đề, khả năng tự nghiên cứu tài liệu và kỹ năng phối hợp nhóm qua các bài tập lớn.
+                        </p>
+                        <p>
+                            Trong tương lai gần, mình hướng tới trở thành một lập trình viên Web chuyên nghiệp, không ngừng hoàn thiện kỹ năng cả về giao diện người dùng lẫn xử lý dữ liệu phía máy chủ.
+                        </p>
+
+                        <div class="cum-nut-cv">
+                            <a href="./cv-nguyen-tuan-anh-kiet.pdf" target="_blank" rel="noopener noreferrer" class="nut nut-chinh">Mở CV (PDF)</a>
+                            <a href="./cv-nguyen-tuan-anh-kiet.pdf" download class="nut nut-vien">Tải xuống CV</a>
+                        </div>
+                    </div>
+
+                    <div class="cot-thong-tin-bo-sung">
+                        <div class="the-thong-tin">
+                            <h3>Thông tin học vấn</h3>
+                            <ul class="danh-sach-chi-tiet">
+                                <li><strong>Trường:</strong> Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</li>
+                                <li><strong>Ngành học:</strong> Công nghệ thông tin (Lớp 25T2)</li>
+                                <li><strong>Thời gian:</strong> 2025 – 2029</li>
+                            </ul>
+                        </div>
+
+                        <div class="the-thong-tin">
+                            <h3>Điểm mạnh &amp; Giá trị cá nhân</h3>
+                            <ul class="danh-sach-chi-tiet">
+                                <li><strong>Tư duy cấu trúc rõ ràng:</strong> Tổ chức mã nguồn tách bạch, dễ đọc, tuân thủ quy chuẩn ngữ nghĩa.</li>
+                                <li><strong>Chủ động tự học:</strong> Khả năng đọc hiểu tài liệu kỹ thuật và áp dụng nhanh vào bài tập thực tế.</li>
+                                <li><strong>Tinh thần trách nhiệm:</strong> Đảm bảo tiến độ công việc cá nhân và hỗ trợ tích cực khi làm việc nhóm.</li>
+                            </ul>
+                        </div>
+
+                        <div class="the-thong-tin">
+                            <h3>Mục tiêu nghề nghiệp ngắn hạn</h3>
+                            <p>
+                                Hoàn thành tốt các học phần chuyên ngành Phát triển Web và Hệ quản trị cơ sở dữ liệu, xây dựng danh mục tối thiểu 5 dự án hoàn chỉnh và sẵn sàng cho vị trí thực tập sinh Frontend/Web Developer.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc nen-phu" id="ky-nang">
+            <div class="khung-chua">
+                <div class="tieu-de-khu-vuc">
+                    <span class="nhan-khu-vuc">02. Năng lực</span>
+                    <h2>Kỹ năng chuyên môn &amp; Bổ trợ</h2>
+                    <p class="chu-thich-khu-vuc">Lưu ý: Các tỷ lệ phần trăm dưới đây là mức tự đánh giá dựa trên quá trình học tập và thực hành.</p>
+                </div>
+
+                <div class="luoi-ky-nang">
+                    <div class="nhom-ky-nang">
+                        <h3>Kỹ năng chuyên môn</h3>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">HTML5 &amp; CSS3 (Flexbox, Grid, Responsive)</span>
+                                <span class="muc-do-ky-nang">85% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 và CSS3 85 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh" style="width: 85%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Xây dựng bố cục chuẩn ngữ nghĩa, tách bạch tệp định kiểu và tối ưu hiển thị trên di động, máy tính bảng và máy tính bàn.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">JavaScript thuần (ES6+, DOM, Events, LocalStorage)</span>
+                                <span class="muc-do-ky-nang">75% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript thuần 75 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh" style="width: 75%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Xử lý tương tác giao diện động, kiểm tra dữ liệu biểu mẫu phía trình duyệt và lưu trữ trạng thái người dùng.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">C / C++ (Cấu trúc dữ liệu &amp; Giải thuật)</span>
+                                <span class="muc-do-ky-nang">80% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="C và C++ 80 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh" style="width: 80%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Thành thạo hàm đệ quy, con trỏ, danh sách liên kết đơn (LIFO/FIFO) và tư duy tối ưu thuật toán cơ bản.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">SQL Server &amp; Thiết kế cơ sở dữ liệu</span>
+                                <span class="muc-do-ky-nang">80% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="SQL Server 80 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh" style="width: 80%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Phân tích ERD, thiết lập ràng buộc toàn vẹn (PK, FK, CK), viết truy vấn phức tạp và thủ tục lưu trữ T-SQL.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">Git (Quản lý phiên bản)</span>
+                                <span class="muc-do-ky-nang">70% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Git 70 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh" style="width: 70%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Quản lý lịch sử thay đổi mã nguồn và tạo nhánh làm việc trong các bài tập lập trình.</p>
+                        </div>
+                    </div>
+
+                    <div class="nhom-ky-nang">
+                        <h3>Kỹ năng bổ trợ</h3>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">Làm việc nhóm &amp; Giao tiếp</span>
+                                <span class="muc-do-ky-nang">85% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Làm việc nhóm 85 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh thanh-phu" style="width: 85%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Phân chia nhiệm vụ rõ ràng, trao đổi thẳng thắn trong đồ án môn học và hoạt động câu lạc bộ sinh viên.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">Tự học &amp; Giải quyết vấn đề</span>
+                                <span class="muc-do-ky-nang">85% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Tự học và giải quyết vấn đề 85 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh thanh-phu" style="width: 85%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Chủ động tìm kiếm nguyên nhân lỗi (debug), đối chiếu tài liệu MDN Web Docs và hoàn thiện giải pháp.</p>
+                        </div>
+
+                        <div class="muc-ky-nang">
+                            <div class="dau-muc-ky-nang">
+                                <span class="ten-ky-nang">Quản lý thời gian &amp; Tổ chức công việc</span>
+                                <span class="muc-do-ky-nang">80% (Tự đánh giá)</span>
+                            </div>
+                            <div class="thanh-tien-trinh" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Quản lý thời gian 80 phần trăm tự đánh giá">
+                                <div class="gia-tri-tien-trinh thanh-phu" style="width: 80%;"></div>
+                            </div>
+                            <p class="mo-ta-ky-nang">Cân bằng hiệu quả giữa lịch học trên giảng đường, thời gian tự luyện lập trình và các hoạt động ngoại khóa.</p>
+                        </div>
+
+                        <div class="khung-the-ky-nang">
+                            <h4>Công cụ sử dụng thường xuyên</h4>
+                            <div class="danh-sach-the-ky-nang">
+                                <span class="the-ky-nang">Visual Studio Code</span>
+                                <span class="the-ky-nang">SQL Server Management Studio</span>
+                                <span class="the-ky-nang">Dev-C++</span>
+                                <span class="the-ky-nang">Chrome DevTools</span>
+                                <span class="the-ky-nang">Git CLI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc" id="du-an">
+            <div class="khung-chua">
+                <div class="tieu-de-khu-vuc">
+                    <span class="nhan-khu-vuc">03. Sản phẩm</span>
+                    <h2>Dự án cá nhân &amp; Học phần</h2>
+                    <p class="chu-thich-khu-vuc">Chọn nhóm bên dưới để lọc danh sách dự án hoặc nhấn "Xem chi tiết" để tìm hiểu quy trình thực hiện.</p>
+                </div>
+
+                <div class="bo-loc-du-an" id="bo-loc-du-an" role="group" aria-label="Bộ lọc nhóm dự án">
+                    <button type="button" class="nut-loc dang-chon" data-nhom="tat-ca">Tất cả</button>
+                    <button type="button" class="nut-loc" data-nhom="website">Website</button>
+                    <button type="button" class="nut-loc" data-nhom="giao-dien">Thiết kế giao diện</button>
+                </div>
+
+                <div class="luoi-du-an" id="luoi-du-an">
+                    <article class="the-du-an" data-nhom="website">
+                        <div class="khung-anh-du-an">
+                            <img src="./anhweb.jpg"
+                                 alt="Minh họa giao diện Website Portfolio Cá Nhân"
+                                 width="600"
+                                 height="340"
+                                 class="anh-du-an">
+                            <span class="nhan-nhom-du-an">Website</span>
+                        </div>
+                        <div class="noi-dung-the-du-an">
+                            <h3>Website Portfolio Cá Nhân</h3>
+                            <p class="mo-ta-du-an">Xây dựng trang web giới thiệu năng lực cá nhân, kỹ năng, dự án và biểu mẫu liên hệ tương tác bằng công nghệ web thuần.</p>
+                            <p class="nguon-goc-du-an"><strong>Nguồn gốc:</strong> Bài tập học phần Thiết kế Web — Hoàn thiện 100%.</p>
+                            <p class="vai-tro-du-an"><strong>Vai trò:</strong> Thiết kế bố cục, viết mã HTML5, CSS3 và lập trình toàn bộ tính năng JavaScript.</p>
+                            <div class="danh-sach-cong-nghe">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript thuần</span>
+                            </div>
+                            <div class="chan-the-du-an">
+                           
+                                <a href="#trang-chu" class="lien-ket-du-an">Xem trang</a>
+                            
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="the-du-an" data-nhom="website">
+                        <div class="khung-anh-du-an">
+                            <img src="./ảnhdn.jpg"
+                                 alt="Minh họa Website Cẩm Nang Du Lịch Đà Nẵng"
+                                 width="600"
+                                 height="340"
+                                 class="anh-du-an">
+                            <span class="nhan-nhom-du-an">Website</span>
+                        </div>
+                        <div class="noi-dung-the-du-an">
+                            <h3>Trang Cẩm Nang Du Lịch Đà Nẵng</h3>
+                            <p class="mo-ta-du-an">Website tĩnh giới thiệu địa điểm tham quan, ẩm thực địa phương và lịch trình gợi ý với bố cục lưới đa thiết bị.</p>
+                            <p class="nguon-goc-du-an"><strong>Nguồn gốc:</strong> Bài tập thực hành học phần Lập trình Web cơ bản — Hoàn thiện 95%.</p>
+                            <p class="vai-tro-du-an"><strong>Vai trò:</strong> Phân chia bố cục Grid/Flexbox, tối ưu hình ảnh và hiệu ứng chuyển cảnh CSS.</p>
+                            <div class="danh-sach-cong-nghe">
+                                <span>HTML5</span>
+                                <span>CSS Grid</span>
+                                <span>Flexbox</span>
+                            </div>
+                            <div class="chan-the-du-an">
+                                <a href="https://visitdanang.travel/vi/cam-nang-du-lich-da-nang-tron-bo-2027-tu-a-den-z-22950" target="_blank" rel="noopener noreferrer" class="lien-ket-du-an">Xem trang</a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="the-du-an" data-nhom="giao-dien">
+                        <div class="khung-anh-du-an">
+               
+                            <img src="./anh3.jpg"
+                                 alt="Minh họa Thiết Kế Giao Diện Bảng Điều Khiển Học Tập"
+                                 width="600"
+                                 height="340"
+                                 class="anh-du-an">
+                            <span class="nhan-nhom-du-an">Thiết kế giao diện</span>
+                        </div>
+                        <div class="noi-dung-the-du-an">
+                            <h3>Giao Diện Bảng Điều Khiển Học Tập</h3>
+                            <p class="mo-ta-du-an">Mẫu giao diện quản lý lịch học, tiến độ tín chỉ và nhắc việc dành cho sinh viên với hệ thống biến màu CSS.</p>
+                            <p class="nguon-goc-du-an"><strong>Nguồn gốc:</strong> Dự án cá nhân tự luyện tập UI/UX — Hoàn thiện 85%.</p>
+                            <p class="vai-tro-du-an"><strong>Vai trò:</strong> Xây dựng hệ thống màu sắc, kiểu chữ, thẻ thống kê và bố cục thanh bên thu gọn.</p>
+                            <div class="danh-sach-cong-nghe">
+                                <span>CSS Variables</span>
+                                <span>CSS Grid</span>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="chan-the-du-an">
+                            
+                                <a href="https://www.notion.com/templates/full-study-dashboard" target="_blank" rel="noopener noreferrer" class="lien-ket-du-an">Xem trang</a>
+                             
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc nen-phu" id="kinh-nghiem">
+            <div class="khung-chua">
+                <div class="tieu-de-khu-vuc">
+                    <span class="nhan-khu-vuc">04. Hành trình</span>
+                    <h2>Học vấn &amp; Hoạt động</h2>
+                </div>
+
+                <div class="dong-thoi-gian">
+                    <article class="moc-thoi-gian">
+                        <div class="cham-moc" aria-hidden="true"></div>
+                        <div class="noi-dung-moc">
+                            <span class="thoi-gian-moc">09/2026 – Hiện tại</span>
+                            <h3>Sinh viên năm 2 — Ngành Công nghệ thông tin</h3>
+                            <p class="don-vi-moc">Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</p>
+                            <p>Tập trung vào các học phần Thiết kế Web, Hệ quản trị cơ sở dữ liệu, Cấu trúc dữ liệu &amp; Giải thuật; hoàn thành đầy đủ các bài thực hành lập trình và đồ án nhóm đúng tiến độ.</p>
+                        </div>
+                    </article>
+
+                    <article class="moc-thoi-gian">
+                        <div class="cham-moc" aria-hidden="true"></div>
+                        <div class="noi-dung-moc">
+                            <span class="thoi-gian-moc">10/2025 – Hiện tại</span>
+                            <h3>Tham gia hoạt động Câu lạc bộ Kỹ năng mềm</h3>
+                            <p class="don-vi-moc">Câu lạc bộ Kỹ năng mềm Đà Nẵng (SClub)</p>
+                            <p>Rèn luyện kỹ năng giao tiếp, thuyết trình trước đám đông, làm việc nhóm và phối hợp tổ chức các hoạt động kết nối sinh viên tại thành phố Đà Nẵng.</p>
+                        </div>
+                    </article>
+
+                    <article class="moc-thoi-gian">
+                        <div class="cham-moc" aria-hidden="true"></div>
+                        <div class="noi-dung-moc">
+                            <span class="thoi-gian-moc">08/2025</span>
+                            <h3>Nhập học chính quy Lớp 25T2 — Công nghệ thông tin</h3>
+                            <p class="don-vi-moc">Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</p>
+                            <p>Bắt đầu chương trình đào tạo Kỹ sư Công nghệ thông tin, tiếp cận nền tảng lập trình C/C++, toán rời rạc và phương pháp học tập bậc đại học.</p>
+                        </div>
+                    </article>
+
+                    <article class="moc-thoi-gian">
+                        <div class="cham-moc" aria-hidden="true"></div>
+                        <div class="noi-dung-moc">
+                            <span class="thoi-gian-moc">06/2025</span>
+                            <h3>Hoàn thành Kỳ thi Tốt nghiệp THPT &amp; Đánh giá năng lực</h3>
+                            <p class="don-vi-moc">Kỳ thi Tốt nghiệp THPT Quốc gia &amp; ĐHQG-HCM</p>
+                            <p>Hoàn thành chương trình giáo dục phổ thông với định hướng khối khoa học tự nhiên, tạo tiền đề theo đuổi chuyên ngành Công nghệ thông tin.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc" id="lien-he">
+            <div class="khung-chua">
+                <div class="tieu-de-khu-vuc">
+                    <span class="nhan-khu-vuc">05. Kết nối</span>
+                    <h2>Liên hệ với mình</h2>
+                    <p class="chu-thich-khu-vuc">Bạn có thể trao đổi về học tập, dự án nhóm hoặc cơ hội thực tập qua thông tin dưới đây.</p>
+                </div>
+
+                <div class="luoi-lien-he">
+                    <div class="thong-tin-lien-he">
+                        <h3>Thông tin kết nối trực tiếp</h3>
+                        <p>Mình luôn sẵn sàng lắng nghe góp ý về mã nguồn cũng như các cơ hội hợp tác phát triển sản phẩm web.</p>
+
+                        <ul class="danh-sach-lien-he">
+                            <li>
+                                <strong>Gmail:</strong>
+                                <a href="mailto:nguyentuananhkiet11082007@gmail.com">nguyentuananhkiet11082007@gmail.com</a>
+                            </li>
+                            <li>
+                                <strong>Số điện thoại:</strong>
+                                <a href="tel:0334419321">0334419321</a>
+                            </li>
+                            <li>
+                                <strong>Khu vực:</strong>
+                                <span>Thành phố Đà Nẵng, Việt Nam</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form class="bieu-mau-lien-he" id="bieu-mau-lien-he" novalidate>
+                        <div class="nhom-truong">
+                            <label for="ho-ten">Họ tên <span class="bat-buoc">*</span></label>
+                            <input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên của bạn" required>
+                            <span class="thong-bao-loi" id="loi-ho-ten" aria-live="polite"></span>
+                        </div>
+
+                        <div class="nhom-truong">
+                            <label for="email">Email <span class="bat-buoc">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="tenban@gmail.com" required>
+                            <span class="thong-bao-loi" id="loi-email" aria-live="polite"></span>
+                        </div>
+
+                        <div class="nhom-truong">
+                            <label for="chu-de">Chủ đề <span class="bat-buoc">*</span></label>
+                            <input type="text" id="chu-de" name="chu-de" placeholder="Tối thiểu 5 ký tự" required>
+                            <span class="thong-bao-loi" id="loi-chu-de" aria-live="polite"></span>
+                        </div>
+
+                        <div class="nhom-truong">
+                            <label for="noi-dung">Nội dung <span class="bat-buoc">*</span></label>
+                            <textarea id="noi-dung" name="noi-dung" rows="5" placeholder="Nhập nội dung tin nhắn (tối thiểu 20 ký tự)" required></textarea>
+                            <span class="thong-bao-loi" id="loi-noi-dung" aria-live="polite"></span>
+                        </div>
+
+                        <button type="submit" class="nut nut-chinh nut-rong">Gửi tin nhắn</button>
+
+                        <div class="thong-bao-thanh-cong" id="thong-bao-thanh-cong" role="status" aria-live="polite" hidden></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="khu-vuc-ghi-nguon" id="nguon-tai-nguyen">
+            <div class="khung-chua">
+                <h3>Ghi nguồn tài nguyên sử dụng</h3>
+                <ul class="danh-sach-ghi-nguon">
+                    <li><strong>Phông chữ:</strong> <em>Be Vietnam Pro</em> và <em>JetBrains Mono</em> từ Google Fonts (giấy phép mở SIL Open Font License).</li>
+                    <li><strong>Biểu tượng:</strong> Các biểu tượng giao diện SVG tự vẽ thủ công.</li>
+                    <li><strong>Hình ảnh:</strong> Ảnh đại diện, ảnh nền và ảnh chụp giao diện dự án do tác giả tự cung cấp.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="chan-trang">
+        <div class="khung-chua noi-dung-chan-trang">
+            <div class="ban-quyen">
+                <p>&copy; 2026 <strong>Nguyễn Tuấn Anh Kiệt</strong>. Xây dựng bằng HTML5, CSS3 và JavaScript thuần.</p>
+            </div>
+
+            <div class="lien-ket-chan-trang">
+                <a href="mailto:nguyentuananhkiet11082007@gmail.com">Gmail</a>
+                <a href="tel:0334419321">SĐT</a>
+              
+            </div>
+
+            <button type="button" class="nut nut-phu nut-nho" id="nut-ve-dau-trang">
+                <span>Về đầu trang</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                </svg>
+            </button>
+        </div>
+    </footer>
+
+    <dialog class="hop-thoai-du-an" id="hop-thoai-du-an" aria-labelledby="tieu-de-hop-thoai">
+        <div class="khung-hop-thoai">
+            <div class="dau-hop-thoai">
+                <div>
+                    <span class="nhan-nhom-hop-thoai" id="nhom-hop-thoai">Nhóm dự án</span>
+                    <h3 id="tieu-de-hop-thoai">Tên dự án</h3>
+                </div>
+                <button type="button" class="nut-bieu-tuong" id="nut-dong-hop-thoai" aria-label="Đóng chi tiết dự án">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="than-hop-thoai" id="noi-dung-hop-thoai"></div>
+        </div>
+    </dialog>
+
+    <script src="./Script1.js"></script>
+</body>
+</html>
