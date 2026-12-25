@@ -1,0 +1,156 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Cantarell, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #f8fafc;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+.khung-noi-dung {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.dau-trang {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.bo-cuc-dau-trang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.dieu-huong {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.dieu-huong a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.dieu-huong a:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.noi-dung-chinh {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.tieu-de-chinh {
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: #0f172a;
+}
+
+.luoi-san-pham {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.the-san-pham {
+    min-width: 0;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 16px;
+    transition: transform 300ms ease-out, border-color 300ms ease-out, box-shadow 300ms ease-out;
+}
+
+.the-san-pham:hover {
+    transform: translateY(-5px);
+    border-color: #dc2626;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.ten-san-pham {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.hinh-san-pham {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.mo-ta-san-pham {
+    font-size: 12px;
+    margin-top: 10px;
+    color: #475569;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (min-width: 600px) {
+    .bo-cuc-dau-trang {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .luoi-san-pham {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tieu-de-chinh {
+        font-size: 30px;
+    }
+
+    .mo-ta-san-pham {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .luoi-san-pham {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tieu-de-chinh {
+        font-size: 32px;
+    }
+
+    .mo-ta-san-pham {
+        font-size: 16px;
+    }
+}
